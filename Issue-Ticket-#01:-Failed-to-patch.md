@@ -14,3 +14,12 @@ even though SIP is already disabled:
 $ csrutil status
 System Integrity Protection status: disabled
 ```
+
+on MacBook Pro (13-inch, 2019):
+
+```
+$ sw_vers
+ProductName:	Mac OS X
+ProductVersion:	10.15.2
+BuildVersion:	19C57
+```
